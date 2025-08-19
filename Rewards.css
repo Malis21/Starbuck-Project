@@ -1,0 +1,393 @@
+body {
+  font-family: "SoDo Sans SemiBold", "Helvetica Neue", Arial, Helvetica, sans-serif;}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 40px;   
+}
+.navbar-nav{
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+
+}
+.nav-item a {
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.nav-item a.active,
+.nav-item a:hover {
+  color: #00754a;
+  border-bottom: 4px solid #00754a;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.store-link {
+  color: black;       
+  text-decoration: none; 
+}
+
+.store-link:hover {
+  color: green;       
+}
+.sign {
+  border: 1px solid black;
+  background: white;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+.sign:hover {
+  background: #f5f5f5;
+}
+.join {
+  background: black;
+  color: white;
+  border: none;
+  padding: 5px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  text-decoration: none;
+}
+.join:hover {
+  background: #484a4a;
+}
+
+.header {
+  width: 100%;            
+  padding: 10px 20px;     
+  background-color: #1e3932;
+  color: #f1f1f1;
+  position: sticky;
+  top: 0;                 
+  z-index: 1000;          
+  align-items: center;
+}    
+.header p {
+  margin: 0;               
+  padding-left: 20px;     
+  flex: 1;                
+}
+.bg-cream {
+  background-color: #f3f1e7;
+}
+.row h2 {
+  font-size: 40px;      
+  color: #1e3932;
+  margin-left: 80px;
+}
+.Par {
+  margin-left: 80px;
+  font-size: 18px;      
+}
+.P a {
+  color: black;
+  text-decoration: none;
+}
+.P a:hover {
+  text-decoration: underline;
+}
+.row button {
+  padding: 8px 20px;
+  background-color: #038157;
+  color: white;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+}
+.Pic {
+  width: 100%;
+  height: auto;
+  position: relative;
+  right: 40px;
+}
+.col-lg-4 {
+  text-align: center;
+}
+.Pic {
+  width: 100%;
+  height: auto;
+  position: relative;
+  right: 40px;
+}
+.row h2 {
+  font-size: 2.5rem;
+  color: #1e3932;
+  margin-left: 80px;
+}
+.Par {
+  margin-left: 80px;
+  font-size: 1.1em;
+}
+.row button {
+  padding: 5px 10px;
+  background-color: #038157;
+  color: white;
+  border-radius: 15px;
+  border: none;
+}
+.Center {
+  text-align: center;
+  margin-top: 50px;
+}
+.col-lg-4 {
+  text-align: center;
+}
+.favorites {
+  overflow: hidden;
+  background-color: #f1f8f5;
+  text-align: center;
+  padding: 0px 20px;
+}
+
+.favorites h3 {
+  margin-top: 50px;
+}
+.tab {
+  overflow: hidden;
+}
+.tablinks {
+  margin-top: 35px;
+}
+.number {
+  font-size: 22px;
+   justify-items: space-between; 
+}
+.star {
+  font-size: 18px; 
+}
+.tab button {
+  background-color: inherit;
+  border: none;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  align-items: center;
+  gap: 2px; 
+  flex-wrap: nowrap;
+  
+}
+.star {
+  color: gold;
+}
+.tab button:hover {
+  color: #00754a;
+  border-bottom: 4px solid;
+}
+.tabcontent {
+  background-color: #d4e9e2; 
+  padding: 30px; 
+  display: none; 
+}
+.tabcontent img {
+  width: 400px;
+  max-width: 100%; 
+  height: auto;
+  display: block;
+  margin-left: 38%; 
+}
+.tabcontent p {
+  font-size: 17px;
+  margin-top: 10px;
+
+}
+.Center2 {
+  text-align: center;
+  margin-top: 80px;
+}
+.bg{
+  background-color: #f3f1e7;
+
+  
+}
+.Center3{
+  text-align: center;
+  padding-top: 40px;
+
+}
+
+.dollar{
+  margin-left: 40px;
+}
+.me-3{
+  margin-top: 85px;
+}
+
+.B{
+  margin-top: 90px;
+}
+.background {
+  background-color: #006241; 
+  background-size: cover;
+  padding: 30px 30px 30px 30px;
+}
+
+.bg-color {
+  background-color: #d4e9e2; 
+  max-width: 1500px;
+  margin: auto;
+  padding: 30px 0;
+}
+
+.Center4 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.btn-join {
+  display: inline-block;
+  background-color: #00754a;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.btn-join:hover {
+  background-color: #006241;
+}
+.questions {
+  width: 100%;        
+  padding: 90px 10%;  
+  box-sizing: border-box; 
+  position: relative; 
+  left: 0;            
+}
+
+.questions h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.questions p {
+  font-size: 16px;
+  line-height: 1.5rem;
+}
+
+.questions a {
+  color: #008000;
+  text-decoration: underline;
+}
+.sup {
+  background-color: #f8f9fa;
+  width: 100%;            
+  padding: 30px;       
+  font-size: small;     
+  box-sizing: border-box;
+}
+.rewards-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin: 40px auto;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+.rewards-section h4 {
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.rewards-section p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.rewards-section a {
+  color: #00754a;
+  text-decoration: none;
+}
+
+.rewards-section a:hover {
+  text-decoration: underline;
+}
+
+.image {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 15px;
+  margin-left: 50px;
+}
+.image img {
+  width: 40px;
+  height: auto;
+  
+}
+.footer {
+  width: 100%;
+  background: #fff;
+  font-size: small;
+  color: #333;
+  padding: 30px 20px;
+}
+
+.footer a {
+  color: black;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+.copy {
+  font-size: 13px;
+  color: #666;
+  position: relative;
+  bottom: 50px;
+  margin-left: 30px;
+  margin-top: 20px;
+}
+@media (max-width: 576px) {
+  .navbar { padding: 10px; align-items: center; }
+  .navbar-nav { gap: 5px; flex-direction: column; width: 100%; }
+  .nav-right { flex-direction: column; gap: 5px; }
+  .row h2 { font-size: 1.5rem; margin-left: 0; text-align: center; }
+  .Par { font-size: 0.95rem; margin-left: 0; text-align: center; }
+  .row button { padding: 5px 8px; font-size: 12px; }
+  .Pic { right: 0; }
+  .image {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start; 
+    margin-left: 0;
+    gap: 10px;
+  }
+  .image img { width: 35px; height: auto; }
+
+  .tabcontent img { width: 100%; }
+  .questions { padding: 50px 5%; }
+
+  .footer {
+    padding: 20px 5%;
+    text-align: left;  
+  }
+
+  .copy {
+    margin-left: 0;
+    bottom: 10px;
+    text-align: left;   
+  }
+}
+
+
+
